@@ -1,54 +1,65 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>З Новим 2027 роком, чарівна!</title>
-<meta name="description" content="Маленьке новорічне диво спеціально для тебе">
-<!-- Замініть https://your-site.com на адресу свого сайту -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://your-site.com/">
-<meta property="og:title" content="Для тебе є новорічний подарунок 🎁">
-<meta property="og:description" content="Відкрий, коли захочеться трішки дива">
-<meta property="og:image" content="https://your-site.com/preview.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://your-site.com/preview.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>З Новим 2027 роком, чарівна!</title>
+  <meta name="description" content="Маленьке новорічне диво спеціально для тебе">
+  <!-- Замініть https://your-site.com на адресу свого сайту -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://happy-new-year-2027-indol.vercel.app/">
+  <meta property="og:title" content="Для тебе є новорічний подарунок 🎁">
+  <meta property="og:description" content="Відкрий, коли захочеться трішки дива">
+  <meta property="og:image" content="https://happy-new-year-2027-indol.vercel.app/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://happy-new-year-2027-indol.vercel.app/preview.png">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
-<main>
-  <header>
-    <svg id="tree" viewBox="0 0 300 380" role="img" aria-label="Ялинка з вогників, торкнися для салюту"></svg>
-    <h1>З Новим роком,<br>чарівна</h1>
-    <p>Вітаю тебе з Новим роком! Хочу, щоб у 2027-му в тебе було багато приводів усміхатися.</p>
-    <div class="timer" id="timer"></div>
-  </header>
-  <section>
-    <h2>Прощавай, 2026-й</h2>
-    <p>Ось і все, ще один рік позаду. Було в ньому всяке: і хороше, і таке, що не хочеться згадувати.</p>
-    <p>Дякую за твої усмішки, наші розмови й теплі моменти. Ти багато з чим впоралася, навіть коли було важко. Похвали себе за це.</p>
-  </section>
-  <section>
-    <h2>З Новим роком!</h2>
-    <p>Від щирого серця вітаю тебе з Новим 2027 роком! Бажаю міцного здоров’я, щастя, любові та миру. Нехай у твоєму домі завжди будуть затишок і достаток, а поруч — рідні та вірні люди.</p>
-    <p>Нехай старий рік забере з собою всі тривоги, образи й невдачі, а залишить тільки добрі спогади.</p>
-  </section>
-  <section>
-    <h2>Моє побажання</h2>
-    <p>Нехай Новий рік принесе тобі радість у кожен день, успіх у справах і здійснення найзаповітніших мрій. Нехай серце буде спокійним, очі — щасливими, а усмішка не зникає з обличчя.</p>
-    <p>Залишайся такою ж красивою, ніжною та світлою. Будь щасливою! З Новим роком і Різдвом Христовим! 🎄</p>
-  </section>
-  <section>
-    <h2>Твій подарунок</h2>
-    <p id="hint">Торкнися коробки тричі</p>
-    <button class="gift" id="gift" aria-label="Відкрити подарунок"><span class="lid"></span><span class="box"></span></button>
-    <div class="note" id="note" aria-live="polite" hidden><p id="wish"></p><button id="again">Ще одне побажання</button></div>
-  </section>
-</main>
-<script src="script.js"></script>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <main>
+    <header>
+      <svg id="tree" viewBox="0 0 300 380" role="img" aria-label="Ялинка з вогників, торкнися для салюту"></svg>
+      <h1>З Новим роком,<br>чарівна</h1>
+      <p>Вітаю тебе з Новим роком! Хочу, щоб у 2027-му в тебе було багато приводів усміхатися.</p>
+      <div class="timer" id="timer"></div>
+    </header>
+    <section>
+      <h2>Прощавай, 2026-й</h2>
+      <p>Ось і все, ще один рік позаду. Було в ньому всяке: і хороше, і таке, що не хочеться згадувати.</p>
+      <p>Дякую за твої усмішки, наші розмови й теплі моменти. Ти багато з чим впоралася, навіть коли було важко. Похвали
+        себе за це.</p>
+    </section>
+    <section>
+      <h2>З Новим роком!</h2>
+      <p>Від щирого серця вітаю тебе з Новим 2027 роком! Бажаю міцного здоров’я, щастя, любові та миру. Нехай у твоєму
+        домі завжди будуть затишок і достаток, а поруч — рідні та вірні люди.</p>
+      <p>Нехай старий рік забере з собою всі тривоги, образи й невдачі, а залишить тільки добрі спогади.</p>
+    </section>
+    <section>
+      <h2>Моє побажання</h2>
+      <p>Нехай Новий рік принесе тобі радість у кожен день, успіх у справах і здійснення найзаповітніших мрій. Нехай
+        серце буде спокійним, очі — щасливими, а усмішка не зникає з обличчя.</p>
+      <p>Залишайся такою ж красивою, ніжною та світлою. Будь щасливою! З Новим роком і Різдвом Христовим! 🎄</p>
+    </section>
+    <section>
+      <h2>Твій подарунок</h2>
+      <p id="hint">Торкнися коробки тричі</p>
+      <button class="gift" id="gift" aria-label="Відкрити подарунок"><span class="lid"></span><span
+          class="box"></span></button>
+      <div class="note" id="note" aria-live="polite" hidden>
+        <p id="wish"></p><button id="again">Ще одне побажання</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
+
 </html>
